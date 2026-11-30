@@ -1,0 +1,126 @@
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.347s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.341s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Nov 30 19:34:15 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 7.367s CPU time, 63.6M memory peak, 0B memory swap peak.
+Nov 30 19:34:17 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 1.
+Nov 30 19:34:17 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 1.
+Nov 30 19:34:17 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:34:17 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:34:17 ecs-d83e enrolld[183040]: 2026/11/30 19:34:17 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:34:17 ecs-d83e enrolld[183041]: 2026/11/30 19:34:17 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:34:17 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 1.
+Nov 30 19:34:17 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:34:17 ecs-d83e enrolld[183053]: 2026/11/30 19:34:17 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:35:29 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:35:29 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'signal'.
+Nov 30 19:35:29 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 7.422s CPU time, 63.6M memory peak, 0B memory swap peak.
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'signal'.
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.452s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'signal'.
+Nov 30 19:35:30 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.464s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:35:31 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 2.
+Nov 30 19:35:31 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:35:31 ecs-d83e enrolld[183659]: 2026/11/30 19:35:31 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:35:32 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 2.
+Nov 30 19:35:32 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 2.
+Nov 30 19:35:32 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:35:32 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:35:32 ecs-d83e enrolld[183666]: 2026/11/30 19:35:32 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:35:32 ecs-d83e enrolld[183667]: 2026/11/30 19:35:32 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:36:40 ecs-d83e systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:36:40 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:36:40 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Nov 30 19:36:40 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 7.143s CPU time, 64.0M memory peak, 0B memory swap peak.
+Nov 30 19:36:43 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 3.
+Nov 30 19:36:43 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:36:43 ecs-d83e enrolld[184300]: 2026/11/30 19:36:43 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'signal'.
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.445s CPU time, 63.3M memory peak, 0B memory swap peak.
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Nov 30 19:36:45 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.452s CPU time, 63.4M memory peak, 0B memory swap peak.
+Nov 30 19:36:47 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 3.
+Nov 30 19:36:47 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 3.
+Nov 30 19:36:47 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:36:47 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:36:47 ecs-d83e enrolld[184371]: 2026/11/30 19:36:47 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:36:47 ecs-d83e enrolld[184372]: 2026/11/30 19:36:47 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:37:45 ecs-d83e systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:37:45 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:37:45 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Nov 30 19:37:45 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 6.848s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:37:48 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 4.
+Nov 30 19:37:48 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:37:48 ecs-d83e enrolld[184894]: 2026/11/30 19:37:48 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8103.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'oom-kill'.
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.430s CPU time, 64.0M memory peak, 0B memory swap peak.
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Nov 30 19:37:56 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.441s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:37:58 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 4.
+Nov 30 19:37:58 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 4.
+Nov 30 19:37:58 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:37:58 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:37:58 ecs-d83e enrolld[185019]: 2026/11/30 19:37:58 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:37:58 ecs-d83e enrolld[185020]: 2026/11/30 19:37:58 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:38:42 ecs-d83e systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:38:42 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:38:42 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Nov 30 19:38:42 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 6.678s CPU time, 63.4M memory peak, 0B memory swap peak.
+Nov 30 19:38:44 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 5.
+Nov 30 19:38:44 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:38:44 ecs-d83e enrolld[185560]: 2026/11/30 19:38:44 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.429s CPU time, 63.4M memory peak, 0B memory swap peak.
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'signal'.
+Nov 30 19:39:06 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.435s CPU time, 63.3M memory peak, 0B memory swap peak.
+Nov 30 19:39:08 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 5.
+Nov 30 19:39:08 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 5.
+Nov 30 19:39:08 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:39:08 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:39:08 ecs-d83e enrolld[185828]: 2026/11/30 19:39:08 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:39:08 ecs-d83e enrolld[185829]: 2026/11/30 19:39:08 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:39:43 ecs-d83e systemd[1]: lab3-inst-8101.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:39:43 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:39:43 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'oom-kill'.
+Nov 30 19:39:43 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 6.911s CPU time, 64.0M memory peak, 0B memory swap peak.
+Nov 30 19:39:46 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 6.
+Nov 30 19:39:46 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:39:46 ecs-d83e enrolld[186188]: 2026/11/30 19:39:46 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8102.service: A process of this unit has been killed by the OOM killer.
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Failed with result 'oom-kill'.
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8102.service: Consumed 7.450s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Failed with result 'signal'.
+Nov 30 19:40:15 ecs-d83e systemd[1]: lab3-inst-8103.service: Consumed 7.455s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:40:17 ecs-d83e systemd[1]: lab3-inst-8102.service: Scheduled restart job, restart counter is at 6.
+Nov 30 19:40:17 ecs-d83e systemd[1]: Started lab3-inst-8102.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8102 -data /root/lab3/data/inst-8102 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:40:17 ecs-d83e enrolld[186547]: 2026/11/30 19:40:17 enrolld v1 监听 127.0.0.1:8102；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8102.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:40:18 ecs-d83e systemd[1]: lab3-inst-8103.service: Scheduled restart job, restart counter is at 6.
+Nov 30 19:40:18 ecs-d83e systemd[1]: Started lab3-inst-8103.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8103 -data /root/lab3/data/inst-8103 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:40:18 ecs-d83e enrolld[186553]: 2026/11/30 19:40:18 enrolld v1 监听 127.0.0.1:8103；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8103.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
+Nov 30 19:40:47 ecs-d83e systemd[1]: lab3-inst-8101.service: Main process exited, code=killed, status=9/KILL
+Nov 30 19:40:47 ecs-d83e systemd[1]: lab3-inst-8101.service: Failed with result 'signal'.
+Nov 30 19:40:47 ecs-d83e systemd[1]: lab3-inst-8101.service: Consumed 6.910s CPU time, 63.9M memory peak, 0B memory swap peak.
+Nov 30 19:40:49 ecs-d83e systemd[1]: lab3-inst-8101.service: Scheduled restart job, restart counter is at 7.
+Nov 30 19:40:49 ecs-d83e systemd[1]: Started lab3-inst-8101.service - /root/lab3/bin/enrolld -addr 127.0.0.1:8101 -data /root/lab3/data/inst-8101 -version v1 -warmup 10s -work 1000000 -leak-kb 16.
+Nov 30 19:40:49 ecs-d83e enrolld[186871]: 2026/11/30 19:40:49 enrolld v1 监听 127.0.0.1:8101；GOMAXPROCS=1；cgroup /sys/fs/cgroup/system.slice/lab3-inst-8101.service；预热 10s；读：work=1000000、pool=32、db-ms=2；写：sync=each
