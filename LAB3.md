@@ -68,28 +68,28 @@ throttle_ratio      rate(cgroup_cpu_throttled_periods_total{job="enrolld"}[${win
 
 各次实验的数据（`scripts/table.sh runs/<名字> ok_rps p50_ms p99_ms server_p99_ms gomaxprocs cg_limit_cores cg_cpu_cores throttle_ratio throttled_s_per_s`，每次一张表）：
 
-100% 
+100%（`runs/a2-base90`）
 
 | step | ok_rps | p50_ms | p99_ms | server_p99_ms | gomaxprocs | cg_limit_cores | cg_cpu_cores | throttle_ratio | throttled_s_per_s |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 92.3 | 6.97 | 10.25 | 9.96 | 2 | 1.0 | 0.400 | 0 | 0 |
 | 2 | 87.7 | 6.96 | 10.12 | 9.95 | 2 | 1.0 | 0.363 | 0 | 0 |
 
-50%
+50%（`runs/a2-q50`）
 
 | step | ok_rps | p50_ms | p99_ms | server_p99_ms | gomaxprocs | cg_limit_cores | cg_cpu_cores | throttle_ratio | throttled_s_per_s |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 92.3 | 6.99 | 34.64 | 37.95 | 2 | 0.5 | 0.396 | 0.250 | 0.0614 |
 | 2 | 87.7 | 6.97 | 29.04 | 25.74 | 2 | 0.5 | 0.365 | 0.143 | 0.0254 |
 
-改法 1：70%
+改法 1：70%（`runs/a2-q70`）
 
 | step | ok_rps | p50_ms | p99_ms | server_p99_ms | gomaxprocs | cg_limit_cores | cg_cpu_cores | throttle_ratio | throttled_s_per_s |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 92.3 | 6.95 | 10.48 | 9.96 | 2 | 0.7 | 0.401 | 0.007 | 0.0008 |
 | 2 | 87.7 | 6.96 | 10.35 | 9.95 | 2 | 0.7 | 0.364 | 0 | 0 |
 
-改法 2：50% 配额 + GOMAXPROCS=1
+改法 2：50% 配额 + GOMAXPROCS=1（`runs/a2-gmp1`）
 
 | step | ok_rps | p50_ms | p99_ms | server_p99_ms | gomaxprocs | cg_limit_cores | cg_cpu_cores | throttle_ratio | throttled_s_per_s |
 |---|---|---|---|---|---|---|---|---|---|
@@ -490,12 +490,12 @@ D2 首轮三个实例均在约 63.7 秒记录到重启，对应缺口为第 61�
 | 选做 | 完成情况与证据 |
 |---|---|
 | O1 GOMEMLIMIT | 已完成，见 §7.1：`runs/o1-gomemlimit`。20 档由第 2 阶段被杀推迟到全程可运行，30 档仍被杀；GC 频率 1.64→3.07 次/秒，每请求 CPU 未上升 |
-| O2 两层伸缩 | <未做 / 参数、`runs/` 目录、结论> |
-| O3 扩错层 | <未做 / 预测、`runs/` 目录、结论> |
-| O4 Kubernetes 的 HPA | <未做 / 环境、配置文件、数据与结论> |
-| O5 换负载均衡器 | <未做 / 配置文件、`runs/` 目录、结论> |
-| O6 两台主机 | <未做 / 拓扑、`runs/` 目录、结论> |
-| O7 迁移到小组项目 | <未做 / 仓库链接、做了什么、结论> |
+| O2 两层伸缩 | 未做 |
+| O3 扩错层 | 未做 |
+| O4 Kubernetes 的 HPA | 未做 |
+| O5 换负载均衡器 | 未做 |
+| O6 两台主机 | 未做 |
+| O7 迁移到小组项目 | 未做 |
 
 ### 7.1 O1 GOMEMLIMIT
 
@@ -571,7 +571,7 @@ sudo systemd-run --unit=lab3-a -p MemoryMax=200M -p MemorySwapMax=0 --setenv=GOM
 
 | GitHub 用户名 | 负责的部分 |
 |---|---|
-| Daniel-647 | 任务 0 环境准备、任务 A（配额、节流与 OOM）、选做 O1 与 O3 |
+| Daniel-647 | 任务 0 环境准备、任务 A（配额、节流与 OOM）、选做 O1 |
 | kanata-0527 | 任务 B（伸缩控制环） |
 | wenzhu4203 | 任务 C（故障注入） |
 | QuQ-art | 任务 D（发布与自愈） |
